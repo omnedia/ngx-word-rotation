@@ -10,7 +10,8 @@ import {
   QueryList,
   signal,
   ViewChild,
-  ViewChildren
+  ViewChildren,
+  ChangeDetectionStrategy
 } from "@angular/core";
 import {interval, Subject, Subscription, takeUntil} from "rxjs";
 
@@ -19,6 +20,7 @@ import {interval, Subject, Subscription, takeUntil} from "rxjs";
   standalone: true,
   imports: [CommonModule],
   templateUrl: "./ngx-word-rotation.component.html",
+  changeDetection: ChangeDetectionStrategy.Eager,
   styleUrl: "./ngx-word-rotation.component.scss",
 })
 export class NgxWordRotationComponent implements AfterViewInit, OnDestroy {
